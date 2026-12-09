@@ -3,10 +3,11 @@ from langchain_core.documents import Document
 
 from app.core.config import get_settings
 from app.retrieval.embeddings import get_embeddings
+from functools import lru_cache
 
 COLLECTION_NAME = "resume"
 
-
+@lru_cache
 def get_vector_store() -> Chroma:
     settings = get_settings()
     return Chroma(
