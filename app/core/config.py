@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     resume_path: str = "data/resume/resume.pdf"
     chroma_dir: str = "data/chroma"
+    retrieval_k: int = 4
+    retrieval_min_score: float = 0.30
 
 @lru_cache
 def get_settings():
