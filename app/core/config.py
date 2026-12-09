@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     resume_path: str = "data/resume/resume.pdf"
     chroma_dir: str = "data/chroma"
     retrieval_k: int = 4
-    retrieval_min_score: float = 0.30
+    retrieval_min_score: float = 0.20
 
 @lru_cache
 def get_settings():
