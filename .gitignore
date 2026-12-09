@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated vector index: rebuilt from the resume with build_index
+data/chroma/
